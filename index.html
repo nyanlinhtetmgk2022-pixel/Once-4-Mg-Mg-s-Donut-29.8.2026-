@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Once 4 Mg Mg's Donut</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI","Noto Sans Myanmar",sans-serif;background:#09090d;color:#eee;min-height:100vh;overflow-x:hidden}
+.cover{position:fixed;inset:0;background:linear-gradient(180deg,#171421,#373248 50%,#0c0c10);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:25px;z-index:20;transition:opacity .9s}
+.cover.hide{opacity:0;pointer-events:none}
+.title{font-family:Georgia,serif;font-size:30px;margin-bottom:20px}
+.sub{max-width:500px;color:#c4c4c8;line-height:1.9;margin-bottom:35px}
+.btn{border:1px solid #555;background:#17171d;color:#fff;border-radius:35px;padding:14px 28px;font-size:16px;cursor:pointer}
+.main{max-width:650px;margin:auto;padding:28px 16px 45px;display:none}
+.main.show{display:block}
+.top-title{text-align:center;font-family:Georgia,serif;font-size:29px;margin-bottom:8px}
+.top-sub{text-align:center;color:#777;margin-bottom:20px}
+.page{display:none;background:#17171c;border:1px solid #292932;border-radius:18px;padding:18px;box-shadow:0 5px 25px rgba(0,0,0,.35)}
+.page.active{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.text-title{text-align:center;font-size:22px;line-height:1.7;margin-bottom:18px}
+.text-box{background:#24243d;border:1px solid #38385d;border-radius:15px;padding:22px;line-height:2;white-space:pre-line;color:#eee}
+.photo-wrap{width:100%;height:min(72vh,680px);border-radius:14px;overflow:hidden;background:#101015;display:flex;align-items:center;justify-content:center}
+.photo-wrap img{width:100%;height:100%;object-fit:contain;display:block}
+.counter{text-align:center;color:#aaa;margin:14px 0 8px}
+.caption{text-align:center;color:#eee;font-size:17px;line-height:1.8;margin:0 8px 4px}
+.music-box{background:#17171c;border:1px solid #292932;border-radius:16px;padding:22px;text-align:center}
+audio{width:100%;margin-top:18px}
+.final-title{text-align:center;color:#d65b5b;font-size:22px;line-height:1.7;margin-bottom:15px}
+.nav{display:flex;gap:10px;margin-top:18px}
+.nav button{flex:1;padding:13px;border:1px solid #444;border-radius:28px;background:#24242d;color:#fff;font-size:15px;cursor:pointer}
+.nav button:disabled{opacity:.35}
+.note{text-align:center;color:#666;font-size:12px;margin-top:18px}
+@media(max-width:450px){.title{font-size:25px}.photo-wrap{height:68vh}.top-title{font-size:25px}.text-box{font-size:16px}}
+</style>
+</head>
+<body>
+<div class="cover" id="cover">
+  <div class="title">Once 4 Mg Mg's Donut</div>
+  <div class="sub">ဝမ်းနည်းတဲ့အခါ အထီးကျန်တဲ့အခါ<br>ဒီ Web ထဲမှာ မောင်ဉာဏ်ရော<br>အမှတ်တရတွေရော အားလုံးရှိနေမှာပါ အချစ်ရေ</div>
+  <button class="btn" onclick="openWeb()">Tap to Open 🌧️</button>
+</div>
+
+<main class="main" id="main">
+  <div class="top-title">Once 4 Mg Mg's Donut</div>
+  <div class="top-sub">Some memories never really leave.</div>
+
+  <!-- 1: FIRST LETTER -->
+  <section class="page active">
+    <div class="text-title">4J 🖤</div>
+    <div class="text-box">အပိုင်ရခဲ့ပြီထင်သော နေ့စွဲများအား
+ပြန်လည် သတိရလျက် ။
+
+▪️ဂန္ဓမာ</div>
+  </section>
+
+  <!-- 2: SECOND LETTER -->
+  <section class="page">
+    <div class="text-title">4J 🖤</div>
+    <div class="text-box">သံသရာတစ်ထောင့်မှာ
+ကိုယ် စောင့်နေမှာပေါ့။
+
+တတ်တူးဆင်တူထိုးဖို့...
+Allsterဖိနပ်လေး ဆင်တူစီးဖို့...
+ကော်ဖီတစ်ခွက်နဲ့ တိတ်တိတ်လေးထိုင်
+Supernatural ဇာတ်လမ်းတွဲ အတူတူကြည့်ဖို့...
+
+စာအုပ်တစ်အုပ်ကို အတူတူဖတ်ရင်း
+မင့်ပါးလေးကို ဖြတ်ခနဲနမ်းလိုက်ဖို့
+ကိုယ်စောင့်နေမှာပေါ့...။
+
+▪️စစ်ငြိမ်း</div>
+  </section>
+
+  <!-- PHOTOS -->
+  <section class="page"><div class="photo-wrap"><img src="1788066262796.jpg" alt="Memory 1"></div><div class="counter">1 / 7</div><div class="caption">Memory 1 🖤</div></section>
+  <section class="page"><div class="photo-wrap"><img src="1788066262799.jpg" alt="Memory 2"></div><div class="counter">2 / 7</div><div class="caption">Memory 2 🖤</div></section>
+  <section class="page"><div class="photo-wrap"><img src="1788066315295.jpg" alt="Memory 3"></div><div class="counter">3 / 7</div><div class="caption">Memory 3 🖤</div></section>
+  <section class="page"><div class="photo-wrap"><img src="1788066315299.jpg" alt="Memory 4"></div><div class="counter">4 / 7</div><div class="caption">Memory 4 🖤</div></section>
+  <section class="page"><div class="photo-wrap"><img src="1788066315303.jpg" alt="Memory 5"></div><div class="counter">5 / 7</div><div class="caption">Memory 5 🖤</div></section>
+  <section class="page"><div class="photo-wrap"><img src="1788066315306.jpg" alt="Memory 6"></div><div class="counter">6 / 7</div><div class="caption">Memory 6 🖤</div></section>
+  <section class="page"><div class="photo-wrap"><img src="1788066315310.jpg" alt="Memory 7"></div><div class="counter">7 / 7</div><div class="caption">Memory 7 🖤</div></section>
+
+  <!-- SONG -->
+  <section class="page">
+    <div class="music-box">
+      <h2>🎵 Our Song</h2>
+      <audio controls loop preload="metadata">
+        <source src="Nyan%20Lin%20Htet%20-%20i%20so%20sorry%20Dount%20%281%29.m4a" type="audio/mp4">
+        Your browser does not support audio.
+      </audio>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <section class="page">
+    <div class="final-title">နောက်ဘဝမှာများ ဆုံခဲ့ကြရင်<br>ဒီဘဝလိုမဖြစ်ပါရစေနဲ့..</div>
+    <div class="text-box">အချစ်ဆိုတာ
+ရိုးစင်းတယ် ရိုးရှင်းတယ်
+တကယ့်ကို သွေးရိုးသားရိုး
+ကျနော်တို့တကယ့်ကို ရိုးသားခဲ့ပါတယ် ။
+
+စိုက်တော့ မုန်ညှင်းပဲ
+စိုက်ရင်းစိုက်ရင်း
+ဘိန်းခင်းဖြစ်သွားတာကတော့
+ကျနော်လည်း မသိဘူး ။
+
+အချစ်ရေ
+မောင်ဉာဏ်မှားပေးမိခဲ့တဲ့
+စိတ်ဒဏ်ရာ စိတ်ဒုက္ခတွေဟာ
+နာကျင်စေဖို့ နည်းနည်းမှ
+ဆန္ဒမရှိခဲ့ပါ။
+
+မဂျူးကို သိပ်ချစ်လွန်းလို့ပါကွယ်။</div>
+  </section>
+
+  <div class="nav">
+    <button id="prev" onclick="changePage(-1)" disabled>← Previous</button>
+    <button id="next" onclick="changePage(1)">Next →</button>
+  </div>
+  <div class="note">Made with memories 🖤</div>
+</main>
+<script>
+let current=0;
+const pages=[...document.querySelectorAll('.page')];
+const prev=document.getElementById('prev');
+const next=document.getElementById('next');
+function openWeb(){
+  document.getElementById('cover').classList.add('hide');
+  setTimeout(()=>{
+    document.getElementById('cover').style.display='none';
+    document.getElementById('main').classList.add('show');
+    window.scrollTo(0,0);
+  },900);
+}
+function changePage(step){
+  const target=current+step;
+  if(target<0||target>=pages.length)return;
+  pages[current].classList.remove('active');
+  current=target;
+  pages[current].classList.add('active');
+  prev.disabled=current===0;
+  next.disabled=current===pages.length-1;
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+document.addEventListener('keydown',e=>{
+  if(e.key==='ArrowRight')changePage(1);
+  if(e.key==='ArrowLeft')changePage(-1);
+});
+</script>
+</body>
+</html>
