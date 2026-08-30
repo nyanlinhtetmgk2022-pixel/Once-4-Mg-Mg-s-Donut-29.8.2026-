@@ -46,6 +46,18 @@ audio{width:100%;margin-top:18px}
   <div class="top-title">Once 4 Mg Mg's Donut</div>
   <div class="top-sub">Some memories never really leave.</div>
 
+  <!-- SONG: FIRST PAGE -->
+  <section class="page">
+    <div class="music-box">
+      <h2>🎵 i'm so sorry dount </h2>
+      <audio id="music" controls loop preload="auto" autoplay>
+        <source src="Nyan%20Lin%20Htet%20-%20i%20so%20sorry%20Dount%20%281%29.m4a" type="audio/mp4">
+        Your browser does not support audio.
+      </audio>
+      <div class="note">Tap to Open လုပ်ပြီးတာနဲ့ သီချင်းက အလိုအလျောက်စတင်ပါမယ် 🎵</div>
+    </div>
+  </section>
+
   <!-- 1: FIRST LETTER -->
   <section class="page active">
     <div class="text-title">4J 🖤</div>
@@ -82,17 +94,6 @@ Supernatural ဇာတ်လမ်းတွဲ အတူတူကြည့်ဖ
   <section class="page"><div class="photo-wrap"><img src="1788066315306.jpg" alt="Memory 6"></div><div class="counter">6 / 7</div><div class="caption">Memory 6 🖤</div></section>
   <section class="page"><div class="photo-wrap"><img src="1788066315310.jpg" alt="Memory 7"></div><div class="counter">7 / 7</div><div class="caption">Memory 7 🖤</div></section>
 
-  <!-- SONG -->
-  <section class="page">
-    <div class="music-box">
-      <h2>🎵 Our Song</h2>
-      <audio controls loop preload="metadata">
-        <source src="Nyan%20Lin%20Htet%20-%20i%20so%20sorry%20Dount%20%281%29.m4a" type="audio/mp4">
-        Your browser does not support audio.
-      </audio>
-    </div>
-  </section>
-
   <!-- FINAL -->
   <section class="page">
     <div class="final-title">နောက်ဘဝမှာများ ဆုံခဲ့ကြရင်<br>ဒီဘဝလိုမဖြစ်ပါရစေနဲ့..</div>
@@ -127,6 +128,16 @@ const pages=[...document.querySelectorAll('.page')];
 const prev=document.getElementById('prev');
 const next=document.getElementById('next');
 function openWeb(){
+  const music=document.getElementById('music');
+  // Tap to Open is a user gesture, so try to start the song immediately.
+  if(music){
+    music.currentTime=0;
+    music.play().catch(()=>{});
+  }
+  current=0;
+  pages.forEach((p,i)=>p.classList.toggle('active',i===0));
+  prev.disabled=true;
+  next.disabled=pages.length<=1;
   document.getElementById('cover').classList.add('hide');
   setTimeout(()=>{
     document.getElementById('cover').style.display='none';
